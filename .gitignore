@@ -1,6 +1,29 @@
-node_modules
-dist
-artifacts
-.DS_Store
+node_modules/
+dist/
+artifacts/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local env
 *.local
+.env
+.env.*
+!.env.example
+
+# Build/cache
 *.tsbuildinfo
+.vite/
+.cache/
+coverage/
+
+# Deploy/IDE/OS
+.vercel/
+.idea/
+.vscode/
+.DS_Store
